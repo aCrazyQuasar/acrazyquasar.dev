@@ -32,6 +32,9 @@ const SHAPES = [
     // T-Shape
     [[1, 1, 1], 
     [0, 1, 0]],
+    // Sqigle
+    [[1, 1, 0],
+    [0, 1, 1]],
     // Corner (2x2 with 1 missing)
     [[1, 1], 
     [1, 0]],
@@ -40,13 +43,14 @@ const SHAPES = [
     [1, 1]]
 ];
 const COLORS = [
+    // Original Colors
     '#ff4757', // Red
     '#2ed573', // Green
     '#1e90ff', // Blue
     '#ffa502', // Orange
     '#eccc68', // Yellow
     '#a55eea', // Purple
-    '#00d2d3'  // Cyan
+    '#00d2d3', // Cyan
 ];
 
 // Animated Piece class
@@ -87,12 +91,11 @@ class FallingShape {
 }
 
 // init
-const pieceCount = 15;
 const pieces = [];
-let nextSkip = 5;
+let nextSkip = 4;
 let currentCol = 0;
 while(currentCol * blockSize < width) {
-    for(let i = 0; i < Math.ceil(Math.random() * 1.25); i++) {
+    for(let i = 0; i < Math.ceil(Math.random() * 1.05); i++) {
         pieces.push(new FallingShape(
             SHAPES[Math.floor(Math.random() * SHAPES.length)],
             COLORS[Math.floor(Math.random() * COLORS.length)],

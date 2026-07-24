@@ -1,26 +1,44 @@
 @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
 :root {
-    /* Brand & Theme Colors */
-    --base-color: #1a2848;       /* Primary Dark Navy */
-    --base-color-light: #2a3d68; /* Lighter variant for hover states */
-    --accent-color: #3b82f6;     /* Vibrant Blue Accent */
-    --accent-color-hover: #2563eb;
+    /* Block Blast Main UI Theme */
+    --base-color: #15182d;          /* Slightly Darker Deep Navy */
+    --base-color-light: #1f243c;    /* Surface / Panel Background */
+    --accent-color: #e67a00;        /* Slightly Darker Orange Accent */
+    --accent-color-hover: #cc6d00;
 
     /* Text Colors */
     --text-color: #ffffff;
-    --text-color-muted: #a0aec0; /* Subdued text for secondary info */
-    --text-color-inverse: #1a202c; /* Dark text for light backgrounds */
+    --text-color-muted: #808c9f;    /* Subdued UI text */
+    --text-color-inverse: #0b0f19;  /* Contrast text for bright buttons */
 
     /* Backgrounds & Surfaces */
-    --bg-primary: #12192c;      /* Main Page Background */
-    --bg-surface: #1a2848;      /* Cards, Modals, Panels */
-    --bg-surface-hover: #23345c;
+    --bg-primary: #0c0f1b;         /* Game Canvas Dark Background */
+    --bg-surface: #181e31;         /* Modal & Menu Container Background */
+    --bg-surface-hover: #222941;
 
-    /* Borders & Dividers */
-    --border-color: #2d3748;
-    --border-radius-sm: 4px;
-    --border-radius-md: 8px;
-    --border-radius-lg: 16px;
+    /* Borders & UI Framing */
+    --border-color: #29324e;
+    --border-radius-sm: 8px;
+    --border-radius-md: 14px;
+    --border-radius-lg: 24px;
+
+    /* Block Blast Palette: Orange */
+    --color-orange: #e67a00;
+    --color-orange-light: #ff9924;
+    --color-orange-dark: #b35f00;
+    --color-orange-hover: #cc6d00;
+
+    /* Block Blast Palette: Blue */
+    --color-blue: #0084e0;
+    --color-blue-light: #33a3ff;
+    --color-blue-dark: #005fb8;
+    --color-blue-hover: #0073c4;
+
+    /* Block Blast Palette: Green */
+    --color-green: #00cc69;
+    --color-green-light: #33ff8c;
+    --color-green-dark: #00994f;
+    --color-green-hover: #00b35c;
 }
 *{
     margin: 0;
@@ -46,7 +64,7 @@ h1{font-size: 4rem;}
 h2{font-size: 3rem;}
 h3{font-size: 2rem;}
 
-p, a, label, span{
+p, a, label, span, button{
     font-size: 1.05rem;
     color: var(--text-color-muted);
     font-family: "Nunito", Arial, sans-serif;
