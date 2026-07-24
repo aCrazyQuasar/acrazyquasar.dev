@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+:root {
+    /* Brand & Theme Colors */
+    --base-color: #1a2848;       /* Primary Dark Navy */
+    --base-color-light: #2a3d68; /* Lighter variant for hover states */
+    --accent-color: #3b82f6;     /* Vibrant Blue Accent */
+    --accent-color-hover: #2563eb;
+
+    /* Text Colors */
+    --text-color: #ffffff;
+    --text-color-muted: #a0aec0; /* Subdued text for secondary info */
+    --text-color-inverse: #1a202c; /* Dark text for light backgrounds */
+
+    /* Backgrounds & Surfaces */
+    --bg-primary: #12192c;      /* Main Page Background */
+    --bg-surface: #1a2848;      /* Cards, Modals, Panels */
+    --bg-surface-hover: #23345c;
+
+    /* Borders & Dividers */
+    --border-color: #2d3748;
+    --border-radius-sm: 4px;
+    --border-radius-md: 8px;
+    --border-radius-lg: 16px;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+#bgCanvas{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: -5;
+}
+h1, h2, h3, h4, h5, h6{
+    font-weight: bolder;
+    font-family: "Nunito", Arial, sans-serif;
+    color: var(--text-color);
+}
+h1{font-size: 4rem;}
+h2{font-size: 3rem;}
+h3{font-size: 2rem;}
+
+p, a, label, span{
+    font-size: 1.05rem;
+    color: var(--text-color-muted);
+    font-family: "Nunito", Arial, sans-serif;
+}
