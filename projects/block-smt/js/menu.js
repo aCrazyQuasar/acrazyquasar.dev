@@ -10,10 +10,17 @@ multiPlayerBtn.addEventListener("click", () => {
     changeMenu(3);
 });
 
+const multiplayerReturnBtn = document.getElementById('multiplayer-return-btn');
+multiplayerReturnBtn.addEventListener("click", () => {
+    changeMenu(1);
+});
+
 function changeMenu(num) {
     const current = document.getElementById(`menu-section-${currentMenu}`);
-    current.classList.remove('active');
+    if (current) current.classList.remove('active');
+    
     currentMenu = num;
+    
     const next = document.getElementById(`menu-section-${currentMenu}`);
-    next.classList.add('active');
+    if (next) next.classList.add('active');
 }

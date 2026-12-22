@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>aCrazyQuasar, frontend developer</title>
+<meta name="description" content="aCrazyQuasar is a frontend developer who loves making silly little projects. Freelancing now, and possibly making a Linux distro.">
+<meta name="theme-color" content="#06070d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="aCrazyQuasar, frontend developer">
+<meta property="og:description" content="I love making silly little projects.">
+<!-- Change this domain if the site lives somewhere else -->
+<meta property="og:image" content="https://acrazyquasar.pages.dev/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/onest.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="boot.js"></script>
+<script src="blackhole.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="hero" id="top">
+  <canvas id="hole" tabindex="0" role="img" aria-label="A black hole with a blue accretion disc. Drag or use the arrow keys to look around it. Click or press Enter to throw a star in."></canvas>
+  <div class="hero-text">
+    <h1>aCrazyQuasar</h1>
+    <p class="role">Frontend developer</p>
+    <p class="lede">I love making silly little projects. I’m freelancing right now, and also possibly making a Linux distro?</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="#work">See my work</a>
+      <a class="btn" href="https://github.com/aCrazyQuasar" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="hint" id="hint" aria-live="polite">Drag to look around. Click to throw a star in.</p>
+  </div>
+</header>
+
+<main>
+  <section id="work" class="mosaic" aria-labelledby="work-h">
+    <h2 id="work-h" class="sr">Work</h2>
+
+    <article class="tile os">
+      <div class="screen" id="os-screen">
+        <img src="assets/quasar-os-boot.webp" width="1280" height="800" alt="Quasar-OS boot screen with a Launch System button">
+        <img class="desk" src="assets/quasar-os-desktop.webp" width="1280" height="800" alt="" loading="lazy">
+        <button id="os-launch" aria-pressed="false" aria-label="Preview the Quasar-OS desktop"></button>
+      </div>
+      <div class="cap">
+        <div>
+          <h3>Quasar-OS</h3>
+          <p>A fake web-based operating system. Potential for a Linux distro.</p>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://quasaros.acrazyquasar.dev/home/" target="_blank" rel="noopener">Visit site</a>
+          <a class="btn" href="https://github.com/aCrazyQuasar/Quasar-OS" target="_blank" rel="noopener">View code</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="tile toy">
+      <canvas id="snake" aria-hidden="true"></canvas>
+      <div class="cap"><div><h3>Quasar Games</h3><p>Coming soon</p></div></div>
+    </article>
+
+    <article class="tile toy">
+      <canvas id="tess" aria-hidden="true"></canvas>
+      <div class="cap"><div><h3>OmnidementionalEngine</h3><p>Coming soon</p></div></div>
+    </article>
+  </section>
+
+  <section id="about" class="mosaic" aria-labelledby="about-h">
+    <div class="tile portrait" id="portrait">
+      <img src="assets/avatar-dots.webp" width="1120" height="1120" alt="aCrazyQuasar’s avatar: a messy-haired cartoon character with a cat tail in front of a black hole" loading="lazy">
+      <img class="real" src="assets/avatar.webp" width="1120" height="1120" alt="" loading="lazy">
+    </div>
+    <div class="tile bio">
+      <h2 id="about-h">Hi there, I’m aCrazyQuasar!</h2>
+      <p>I’m a frontend developer and I love making silly little projects. I’m currently doing freelance work, and also possibly making a Linux distro?</p>
+      <p>If you want to work on something together, send me an email.</p>
+    </div>
+  </section>
+
+  <section id="languages" class="mosaic" aria-label="Languages and tools">
+    <div class="tile langs know">
+      <h2>Languages I know</h2>
+      <ul><li>Python</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Node.js</li><li>Lua</li><li>Java</li><li>SQL</li></ul>
+    </div>
+    <div class="tile langs next">
+      <h2>What I want to learn</h2>
+      <ul><li>SQLite</li><li>MongoDB</li><li>Assembly</li><li>C#</li><li>Rust</li><li>C</li></ul>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <h2>Say hi</h2>
+  <a class="mail" href="mailto:acrazyquasar@gmail.com">acrazyquasar@gmail.com</a>
+</footer>
+
+<div class="dock" id="dock">
+  <div class="panel" id="panel" hidden>
+    <div class="row"><a href="mailto:acrazyquasar@gmail.com"><span>Email</span>acrazyquasar@gmail.com</a><button id="copy" type="button">Copy</button></div>
+    <a class="row" href="https://github.com/aCrazyQuasar" target="_blank" rel="noopener"><span>GitHub</span>aCrazyQuasar</a>
+    <a class="row" href="https://www.youtube.com/@aCrazyQuasar" target="_blank" rel="noopener"><span>YouTube</span>@aCrazyQuasar</a>
+    <a class="row" href="https://www.twitch.tv/acrazyquasar" target="_blank" rel="noopener"><span>Twitch</span>acrazyquasar</a>
+    <a class="row" href="https://discord.gg/ahZE4YFb4F" target="_blank" rel="noopener"><span>Discord</span>Join the server</a>
+  </div>
+  <button class="pill hi" id="hi" type="button" aria-expanded="false" aria-controls="panel"><i aria-hidden="true"></i>Say hi</button>
+  <nav class="pill" aria-label="Sections">
+    <a href="#work">Work</a><a href="#about">About</a><a href="#languages">Languages</a>
+  </nav>
+</div>
+</body>
+</html>

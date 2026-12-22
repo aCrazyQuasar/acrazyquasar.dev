@@ -60,7 +60,7 @@ h1, h2, h3, h4, h5, h6{
     font-family: "Nunito", Arial, sans-serif;
     color: var(--text-color);
 }
-h1{font-size: 4rem;}
+h1{font-size: min(4rem, 10vw);}
 h2{font-size: 3rem;}
 h3{font-size: 2rem;}
 

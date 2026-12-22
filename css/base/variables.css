@@ -1,7 +1,31 @@
-:root{
-    --background-color: #1e1e1e;
-    --surface-color: #2e2e2e;
-    --text-color: #ffffff;
-    --brand-color: #724fe4;
-    --accent-color: #3A86FF;
+:root {
+    /* Background */
+    --base-color: #090A14;
+
+    /* Surfaces */
+    --surface-dark: #0D1020;
+    --surface-color: #131629;
+    --surface-light: #1B2038;
+    --surface-lighter: #252C49;
+
+    /* Text */
+    --text-color: #F8FAFC;
+    --text-secondary: #CBD5E1;
+    --text-muted: #94A3B8;
+
+    /* Brand - Blue */
+    --brand-dark: #1E40AF;
+    --brand-color: #3B82F6;
+    --brand-light: #60A5FA;
+    --brand-lighter: #93C5FD;
+
+    /* Accent - Pink */
+    --accent-dark: #9D174D;
+    --accent-color: #F43F8E;
+    --accent-light: #FB71AA;
+    --accent-lighter: #FDA4C8;
+
+    /* Fonts */
+    --font-legible: 'Nunito';
+    --font-decorative: 'Martian Mono';
 }
