@@ -21,7 +21,7 @@
 
   /* ---------- Black hole ---------- */
   (function hole() {
-    const canvas = $('hole'), hint = $('hint');
+    const canvas = $('hero-canvas'), hint = $('hint');
     const finishPage = () => { root.classList.remove('booting'); try { sessionStorage.setItem('booted', '1'); } catch (e) {} };
     let bh = null;
     try { bh = createBlackHole(canvas); } catch (e) { console.warn('Black hole unavailable:', e); }
