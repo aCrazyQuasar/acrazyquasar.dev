@@ -1,12 +1,63 @@
-header{
+header.hero{
     box-sizing: border-box;
     width: 100vw;
-    max-width: 100vw;
     height: 100vh;
     overflow: hidden;
 }
 #hero-canvas{
     width: 100%;
     height: 100vh;
-
+}
+html.booting body header.hero .hero-text{    transform: translate(-50%, 32px);
+    transform: translate(-50%, 32px);
+    opacity: 0;
+    filter: blur(5px);
+}
+header.hero .hero-text{
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translate(-50%, 0);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    opacity: 1;
+    filter: none;
+    gap: 20px;
+    user-select: none;
+    transition: 1s ease;
+    @starting-style{
+        transform: translate(-50%, 32px);
+        opacity: 0;
+        filter: blur(5px);
+    }
+}
+header.hero .hero-text .cta-btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    list-style: none;
+    list-style-type: none;
+}
+header.hero .hero-text .cta-btns .cta-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    background-color: var(--brand-color);
+    padding: 1rem 2rem;
+    cursor: pointer;
+    border-radius: 10px;
+    text-decoration: none;
+    color: var(--text-primary);
+    font-weight: bold;
+    transition: 150ms ease;
+}
+header.hero .hero-text .cta-btns .cta-btn:hover{ transform: translateY(-2px); }
+header.hero .hero-text .cta-btns .cta-btn:active{ transform: translateY(0); }
+header.hero .hero-text .cta-btns .cta-btn svg{
+    fill: var(--text-primary);
 }

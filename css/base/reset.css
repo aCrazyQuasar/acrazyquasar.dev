@@ -9,4 +9,17 @@ body{
     background-color: var(--base-color);
     color: var(--text-color);
     font-family: var(--font-legible);
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+main{
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+section{
+    width: 100%;
+    max-width: 1350px;
 }

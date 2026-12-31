@@ -1,0 +1,23 @@
+#about-me{
+    padding: 48px 0;
+    display: flex;
+    flex-shrink: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 16px;
+}
+#about-me .about-pfp{
+    aspect-ratio: 1/1;
+    width: min(500px, 100%);
+    border-radius: 25px;
+    object-fit: cover;
+}
+#about-me .about-text{
+    padding: 2rem 3rem;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+}
