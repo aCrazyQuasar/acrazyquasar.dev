@@ -18,6 +18,7 @@ nav .logo{
     justify-content: center;
     align-items: center;
     gap: 16px;
+    text-decoration: none;
 }
 nav .nav-group{
     display: contents;
