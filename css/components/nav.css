@@ -67,3 +67,46 @@ nav .nav-btns .nav-btn:hover{
 #sidebar-close{
     display: none;
 }
+
+@media(max-width: 950px) {
+    nav .nav-btns { display: none; }
+    nav .nav-links { display: contents; }
+    #sidebar-open, #sidebar-close{
+        display: block;
+    }
+    nav .nav-group{
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: 300px;
+        max-width: 300px;
+        transform: translateX(300px);
+        transition: 0.3s ease;
+        background-color: var(--surface-dark);
+    }
+    #sidebar-check:checked ~ .nav-group{ transform: translateX(0); }
+    #sidebar-overlay{ transition: 0.3s ease; }
+    #sidebar-check:checked ~ #sidebar-overlay{
+        display: block;
+        position: fixed;
+        background-color: black;
+        opacity: 0.75;
+        inset: 0;
+    }
+    .nav-link, #sidebar-close{
+        padding: 20px;
+        display: block;
+        width: 300px;
+        box-sizing: border-box;
+        cursor: pointer;
+    }
+    .nav-link:hover{
+        text-decoration: none !important;
+        background-color: var(--surface-lighter);
+    }
+}

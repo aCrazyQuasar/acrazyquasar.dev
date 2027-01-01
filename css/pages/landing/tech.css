@@ -1,0 +1,29 @@
+.tech-bubbles{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.tech-bubbles .tech-bubble{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 12px;
+    padding: 1rem;
+    background-color: var(--surface-color);
+    border-radius: 5px;
+}
+.tech-bubbles .tech-bubble svg{
+    width: 50px;
+    aspect-ratio: 1/1;
+    /* fill: var(--brand-color); */
+}
+.tech-bubbles .tech-bubble .text{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 2px;
+}
