@@ -1,0 +1,9 @@
+fieldset{
+    border: 2px solid var(--surface-light);
+    border-radius: 25px;
+    padding: 2rem 3rem;
+    box-sizing: border-box;
+}
+legend{
+    padding: 0 1rem;
+}

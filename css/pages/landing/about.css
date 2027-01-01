@@ -3,7 +3,8 @@
     display: flex;
     flex-shrink: wrap;
     justify-content: center;
-    align-items: flex-start;
+    align-items: flex-end;
+    height: fit-content;
     gap: 16px;
 }
 #about-me .about-pfp{
@@ -13,11 +14,18 @@
     object-fit: cover;
 }
 #about-me .about-text{
+    border: 2px solid var(--surface-light);
     padding: 2rem 3rem;
-    height: 100%;
+    height: 500px;
+    box-sizing: border-box;
+    border-radius: 25px;
     display: flex;
-    justify-content: center;
+    justify-content: flex-end;
     align-items: flex-start;
     flex-direction: column;
     gap: 12px;
+    background: radial-gradient(circle at 100% 0%, var(--brand-color), transparent 60%);
+}
+#about-me .about-text p{
+    font-size: 1.25rem;
 }
